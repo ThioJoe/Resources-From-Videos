@@ -1,4 +1,4 @@
-# iPhone dialer code dictionary
+# iPhone Dialer Codes
 
 **As of iOS 27.3**
 
